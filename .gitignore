@@ -1,0 +1,13 @@
+.env*
+.venv/
+*.sqlite3*
+__pycache__/
+*.py[cod]
+.DS_Store
+collected/
+uploads/
+*.log
+
+# Gregale local project context
+.gregale/
+.gregale/

@@ -1,0 +1,26 @@
+{% load wagtailcore_tags %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title }} · Harbor bulletin</title>
+  <style>
+    body { max-width: 38rem; margin: 12vh auto; padding: 0 1.3rem; font: 1.2rem/1.65 system-ui; color: #17394b; }
+    h1 { line-height: 1.2; }
+    a { color: #046e6e; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    {% block body %}
+    <h1>Harbor bulletin</h1>
+    {% for post in page.get_children.live.public %}
+      <p><a href="{% pageurl post %}">{{ post.title }}</a></p>
+    {% empty %}
+      <p>No announcements today.</p>
+    {% endfor %}
+    {% endblock %}
+  </main>
+</body>
+</html>

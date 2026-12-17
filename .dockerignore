@@ -1,0 +1,10 @@
+.git
+.env*
+.venv
+*.sqlite3*
+**/__pycache__
+.DS_Store
+collected
+uploads
+*.log
+.gregale
